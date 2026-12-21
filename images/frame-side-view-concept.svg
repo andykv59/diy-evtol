@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1015" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="none">
+  <rect width="2000" height="1015" fill="#fff"/>
+  <!-- ground -->
+  <line x1="118" y1="882" x2="1882" y2="882" stroke="#999" stroke-width="2"/>
+  <!-- propeller discs (side view) -->
+  <g stroke="#d4582f" stroke-width="5" stroke-linecap="round">
+    <line x1="185" y1="300" x2="888" y2="300"/>
+    <line x1="185" y1="450" x2="888" y2="450"/>
+    <line x1="1112" y1="499" x2="1815" y2="499"/>
+    <line x1="1112" y1="647" x2="1815" y2="647"/>
+  </g>
+  <g stroke="#e8a48c" stroke-width="2">
+    <line x1="538" y1="300" x2="538" y2="450"/>
+    <line x1="1462" y1="499" x2="1462" y2="647"/>
+  </g>
+  <!-- roll bar / pilot envelope -->
+  <g stroke="#555" stroke-width="2.5">
+    <polyline points="538,375 670,244 1440,836"/>
+    <line x1="538" y1="375" x2="905" y2="745"/>
+  </g>
+  <!-- battery -->
+  <rect x="838" y="742" width="294" height="82" rx="10" fill="#faebd7" stroke="#8b5a2b" stroke-width="1.5"/>
+  <!-- frame -->
+  <g stroke="#1a1a1a" stroke-width="4">
+    <polyline points="538,375 558,838 1440,838 1462,573"/>
+    <line x1="538" y1="375" x2="1462" y2="573"/>
+    <line x1="1000" y1="472" x2="1000" y2="838"/>
+  </g>
+  <circle cx="538" cy="375" r="17" stroke="#1a1a1a" stroke-width="3.5" fill="#fff"/>
+  <circle cx="1462" cy="573" r="17" stroke="#1a1a1a" stroke-width="3.5" fill="#fff"/>
+  <!-- pilot -->
+  <circle cx="700" cy="335" r="35" stroke="#555" stroke-width="3.5"/>
+  <polyline points="720,375 935,700 1368,700" stroke="#888" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- clearance dimension -->
+  <line x1="1846" y1="655" x2="1846" y2="876" stroke="#555" stroke-width="2"/>
+  <!-- leader lines -->
+  <g stroke="#777" stroke-width="1.5" stroke-dasharray="6 6">
+    <line x1="412" y1="195" x2="530" y2="365"/>
+    <line x1="882" y1="195" x2="685" y2="250"/>
+    <line x1="1530" y1="378" x2="1470" y2="555"/>
+    <line x1="985" y1="828" x2="985" y2="930"/>
+  </g>
+  <g fill="#444" stroke="none">
+    <text x="118" y="170">Rear boom, z ≈ 1.15 m</text>
+    <text x="795" y="170">Roll bar and parachute</text>
+    <text x="1383" y="353">Front boom, z ≈ 0.70 m</text>
+    <text x="1662" y="777">≥ 450 mm</text>
+    <text x="985" y="970" text-anchor="middle">Battery under the seat, near x ≈ 0</text>
+  </g>
+</svg>
