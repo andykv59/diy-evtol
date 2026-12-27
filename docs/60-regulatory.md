@@ -1,5 +1,7 @@
 # 60 Regulatory
 
+Applies to the Octet aircraft, not the Octode prototype.
+
 ## Current state
 - Not started
 

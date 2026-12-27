@@ -1,6 +1,6 @@
-# 70 X500 Prototype
+# 70 X500 Prototype "Octode"
 
-A small unmanned aircraft for working out the Cube Orange+ and ArduPilot. This is a separate work area: its numbers do not apply to the full-size aircraft and do not change document [00](00-baseline-parameters-and-decisions.md).
+Octode is a small unmanned aircraft for working out the Cube Orange+ and ArduPilot. This is a separate work area: its numbers do not apply to the full-size aircraft and do not change document [00](00-baseline-parameters-and-decisions.md). The full-size aircraft referred to below is Octet.
 
 ## Current state (2026-12-27)
 - Goal: work out the controller, control, sensors and failure handling on small motors before the full-size aircraft.
@@ -169,7 +169,7 @@ Move on only when the condition is met. No propellers before stage 4.
 
 Before stages 6–8, check whether flying is permitted at that location (wartime restrictions, see 60).
 
-## What carries over to the full-size aircraft
+## What carries over to the full-size aircraft (Octet)
 | Carries over | Does not carry over |
 |---|---|
 | Frame type, motor numbers and directions | PIDs, filters, accelerations |
@@ -189,4 +189,5 @@ Before stages 6–8, check whether flying is permitted at that location (wartime
 |---|---|---|
 | 2026-12-27 | A separate prototype on an X500 V2 frame, 4×2 coaxial | Owner's decision: work out the Cube Orange+ and ArduPilot on small motors |
 | 2026-12-27 | We design the paired motor mounts ourselves as soon as the frame arrives | Owner's decision: the frame has no mounts for 8 motors in pairs |
+| 2026-12-27 | Prototype name Octode, full-size aircraft name Octet | Owner's decision, details in 00 |
 | 2026-12-27 | Fly on the existing 6S2P Li-ion with a thrust limit; do not buy a 4S ~5000 | Batteries already bought; in simulation the 0.7 limit removes uneven motor operation |

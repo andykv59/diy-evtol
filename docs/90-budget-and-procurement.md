@@ -1,5 +1,7 @@
 # 90 Budget and Procurement
 
+Budget of the Octet aircraft. The Octode prototype's components are in document 70.
+
 ## Mass budget
 First estimate 2026-12-16 (MTOW 225 kg). The battery gets whatever is left after everything else.
 | Subsystem | Estimate, kg | Actual, kg | Note |

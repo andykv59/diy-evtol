@@ -2,6 +2,8 @@
 
 An open-source project to design and build a single-seat crewed eVTOL (electric vertical takeoff and landing aircraft) for private, non-commercial recreational flying.
 
+The aircraft is named **Octet** (8 motors in 4 coaxial pairs). **Octode** is the small X500-based prototype used to work out the flight controller setup.
+
 > **Safety notice.** This is an experimental, uncertified aircraft under active design. The documents here are working engineering notes, not a validated design. Calculations contain assumptions marked for verification by testing. Nothing in this repository has been flight-tested. Do not build or fly anything based on it without your own independent engineering review, testing and the approvals required where you live. You use this material entirely at your own risk.
 
 ## Key parameters

@@ -1,10 +1,10 @@
-# eVTOL Technical Specification
+# Octet eVTOL Technical Specification
 
 _Living document, updated as the project progresses. Original dated 2026-12-15; numbers synchronized with document 00 on 2026-12-21; the steel boom center section (document 10.3) added on 2026-12-22. If a number here differs from [00 Baseline Parameters and Decisions](00-baseline-parameters-and-decisions.md), the number in 00 is correct._
 
 ## 1. General information and purpose
 
-The aircraft is a private single-seat crewed eVTOL multicopter (coaxial X8 layout, H-type frame) for recreational low-altitude flight. Commercial use, passenger carriage and flight over people are not intended.
+The Octet aircraft (name chosen 2026-12-27) is a private single-seat crewed eVTOL multicopter (coaxial X8 layout, H-type frame) for recreational low-altitude flight. Commercial use, passenger carriage and flight over people are not intended.
 
 **Use cases**
 
