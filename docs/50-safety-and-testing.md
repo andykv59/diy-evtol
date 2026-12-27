@@ -3,14 +3,16 @@
 For baseline numbers see [00 Baseline Parameters and Decisions](00-baseline-parameters-and-decisions.md).
 
 ## Current state
-- Not started
+- Testing has not started
+- Operating condition (2026-12-25): takeoff and landing only from a level site without vegetation, sand or small stones. Landing on grass only in an emergency: level, ~250 mm minus blade deflection remains to the blades; with 5° roll, ~150 mm minus deflection
 
 ## Open questions
 - Ballistic parachute: model, minimum deployment altitude
 - Failure analysis (motor, ESC, battery, FC) and aircraft behaviour
 - Pilot protection: cage, seat, belts, helmet
 - Test program: test stand → unmanned tethered → ballast → piloted tethered → free flight
-- Preflight inspection checklist (including cleanliness of the lidar lens and radar radome)
+- Ground effect on the front propellers with the boom axis at 0.53 m: check the nose-up moment on the tether
+- Preflight inspection checklist (level site, no vegetation or stones; including cleanliness of the lidar lens and radar radome)
 
 ## Height sensor tests (US-D1 radar + LW20/C lidar, see 40)
 Risks: dust and snow in the downwash → lidar reports a false low height; water → lidar loses signal; landing gear in the radar's field of view → constant false height; the radar's 0.5 m threshold.

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="1360" height="680" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222">
+<rect width="680" height="340" fill="#fff"/>
+<text x="340" y="22" text-anchor="middle" font-weight="600">View from the right side</text>
+<text x="20" y="44" font-weight="600">← Tail</text><text x="660" y="44" text-anchor="end" font-weight="600">Nose →</text>
+<line x1="340" y1="50" x2="340" y2="290" stroke="#aaa" stroke-dasharray="5 5"/>
+<g fill="#888"><rect x="179" y="89" width="8" height="68" rx="2"/><rect x="493" y="156" width="8" height="68" rx="2"/><circle cx="183" cy="123" r="9"/><circle cx="497" cy="190" r="9"/></g>
+<g fill="#2f6fc4"><rect x="63" y="86" width="240" height="6" rx="3" transform="rotate(8 183 89)"/><rect x="377" y="153" width="240" height="6" rx="3" transform="rotate(-8 497 156)"/></g>
+<g fill="#d9603b"><rect x="63" y="154" width="240" height="6" rx="3" transform="rotate(-8 183 157)"/><rect x="377" y="221" width="240" height="6" rx="3" transform="rotate(8 497 224)"/></g>
+<g font-size="12" fill="#555"><text x="308" y="127">narrower</text><text x="372" y="194" text-anchor="end">narrower</text><text x="56" y="127" text-anchor="end">wider</text><text x="624" y="194">wider</text><text x="20" y="318">Ground</text><text x="340" y="318" text-anchor="middle">Aircraft center</text></g>
+<text x="183" y="204" text-anchor="middle">Rear pair</text><text x="497" y="268" text-anchor="middle">Front pair</text>
+<line x1="20" y1="300" x2="660" y2="300" stroke="#555"/>
+</svg>

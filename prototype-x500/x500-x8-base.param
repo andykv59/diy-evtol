@@ -1,0 +1,93 @@
+# X500 V2 coaxial X8 prototype, ArduCopter 4.7.3, Cube Orange+
+# Starting point for 6S Li-ion (6S1P/6S2P) and 8" props. For 4S LiPo also load battery-4s-lipo.param. Load, reboot, load again, reboot.
+# NOT included: calibrations, GPS, lidar (depend on hardware).
+
+# --- Frame: OctaQuad X, same as the full-size aircraft ---
+FRAME_CLASS,4
+FRAME_TYPE,1
+
+# --- Motors on MAIN 1-8, DShot300 (no bidirectional DShot on Cube MAIN) ---
+BRD_IO_DSHOT,1
+MOT_PWM_TYPE,5
+SERVO_DSHOT_ESC,2
+SERVO1_FUNCTION,33
+SERVO2_FUNCTION,34
+SERVO3_FUNCTION,35
+SERVO4_FUNCTION,36
+SERVO5_FUNCTION,37
+SERVO6_FUNCTION,38
+SERVO7_FUNCTION,39
+SERVO8_FUNCTION,40
+
+# --- Thrust curve and battery compensation, 6S Li-ion, thrust limited ---
+# SPIN_MAX 0.7 cuts the excess 6S thrust. Do not change it after AutoTune.
+# SPIN_ARM/SPIN_MIN: confirm in Motor Test that all motors start and run steadily.
+MOT_SPIN_MAX,0.7
+MOT_SPIN_MIN,0.08
+MOT_SPIN_ARM,0.05
+MOT_THST_EXPO,0.6
+MOT_THST_HOVER,0.25
+MOT_HOVER_LEARN,2
+MOT_BAT_VOLT_MAX,25.2
+MOT_BAT_VOLT_MIN,18.0
+MOT_BAT_CURR_MAX,40
+
+# --- Filters and accelerations, start values for 8" props ---
+INS_GYRO_FILTER,50
+INS_ACCEL_FILTER,10
+ATC_RAT_RLL_FLTD,25
+ATC_RAT_RLL_FLTT,25
+ATC_RAT_PIT_FLTD,25
+ATC_RAT_PIT_FLTT,25
+ATC_RAT_YAW_FLTT,25
+ATC_RAT_YAW_FLTE,2
+ATC_ACC_R_MAX,1100
+ATC_ACC_P_MAX,1100
+ATC_ACC_Y_MAX,200
+
+# --- ELRS receiver DBR4 on TELEM2 (SERIAL2) ---
+SERIAL2_PROTOCOL,23
+SERIAL2_OPTIONS,0
+RSSI_TYPE,3
+RC_OPTIONS,8992
+
+# --- Transmitter channels: 5 arm, 6 mode, 8 motor stop ---
+FLTMODE_CH,6
+FLTMODE1,0
+FLTMODE2,0
+FLTMODE3,2
+FLTMODE4,2
+FLTMODE5,5
+FLTMODE6,5
+RC5_OPTION,153
+# Channel 7 = EKF source (option 90): set only after optical flow and EK3_SRC2_* are configured
+RC7_OPTION,0
+RC8_OPTION,31
+
+# --- Limits and failsafes for first flights ---
+FS_THR_ENABLE,3
+FS_EKF_ACTION,1
+# Holybro PM02 V3 (analog) on POWER1; verify scales with a multimeter
+BATT_MONITOR,4
+BATT_VOLT_PIN,14
+BATT_CURR_PIN,15
+BATT_VOLT_MULT,18.182
+BATT_AMP_PERVLT,36.364
+BATT_LOW_VOLT,19.8
+BATT_CRT_VOLT,18.6
+BATT_FS_LOW_ACT,1
+BATT_FS_CRT_ACT,1
+# Circle fence needs GPS. For tethered flights without GPS set FENCE_TYPE,1
+FENCE_ENABLE,1
+FENCE_TYPE,3
+FENCE_ACTION,1
+FENCE_ALT_MAX,30
+FENCE_RADIUS,50
+ATC_ANGLE_MAX,20
+LAND_SPD_MS,0.5
+LAND_SPD_HIGH_MS,0.5
+PILOT_SPD_UP,1.5
+PILOT_SPD_DN,1.0
+
+# --- Logging ---
+LOG_DISARMED,1

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" font-family="Arial,sans-serif"><rect width="640" height="640" fill="#fff"/>
+<text x="320" y="34" text-anchor="middle" font-size="20" font-weight="bold">X500 prototype: motors, top view</text>
+<path d="M320 62l14 24h-28z" fill="#333"/><text x="345" y="82" font-size="14">front</text>
+<line x1="320" y1="300" x2="190" y2="170" stroke="#777" stroke-width="10"/>
+<line x1="320" y1="300" x2="450" y2="170" stroke="#777" stroke-width="10"/>
+<line x1="320" y1="300" x2="190" y2="430" stroke="#777" stroke-width="10"/>
+<line x1="320" y1="300" x2="450" y2="430" stroke="#777" stroke-width="10"/>
+<rect x="265" y="245" width="110" height="110" rx="8" fill="#eee" stroke="#555"/><text x="320" y="305" text-anchor="middle" font-size="15">Cube</text>
+<circle cx="190" cy="170" r="88" fill="#fff" fill-opacity=".88" stroke="#1f5fa8" stroke-width="3"/>
+<text x="190" y="144" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f5fa8">2 upper</text><text x="190" y="165" text-anchor="middle" font-size="15" fill="#1f5fa8">CW</text>
+<text x="190" y="198" text-anchor="middle" font-size="22" font-weight="bold" fill="#c2560c">5 lower</text><text x="190" y="219" text-anchor="middle" font-size="15" fill="#c2560c">CCW</text>
+<circle cx="450" cy="170" r="88" fill="#fff" fill-opacity=".88" stroke="#1f5fa8" stroke-width="3"/>
+<text x="450" y="144" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f5fa8">1 upper</text><text x="450" y="165" text-anchor="middle" font-size="15" fill="#1f5fa8">CCW</text>
+<text x="450" y="198" text-anchor="middle" font-size="22" font-weight="bold" fill="#c2560c">6 lower</text><text x="450" y="219" text-anchor="middle" font-size="15" fill="#c2560c">CW</text>
+<circle cx="190" cy="430" r="88" fill="#fff" fill-opacity=".88" stroke="#1f5fa8" stroke-width="3"/>
+<text x="190" y="404" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f5fa8">3 upper</text><text x="190" y="425" text-anchor="middle" font-size="15" fill="#1f5fa8">CCW</text>
+<text x="190" y="458" text-anchor="middle" font-size="22" font-weight="bold" fill="#c2560c">8 lower</text><text x="190" y="479" text-anchor="middle" font-size="15" fill="#c2560c">CW</text>
+<circle cx="450" cy="430" r="88" fill="#fff" fill-opacity=".88" stroke="#1f5fa8" stroke-width="3"/>
+<text x="450" y="404" text-anchor="middle" font-size="22" font-weight="bold" fill="#1f5fa8">4 upper</text><text x="450" y="425" text-anchor="middle" font-size="15" fill="#1f5fa8">CW</text>
+<text x="450" y="458" text-anchor="middle" font-size="22" font-weight="bold" fill="#c2560c">7 lower</text><text x="450" y="479" text-anchor="middle" font-size="15" fill="#c2560c">CCW</text>
+<text x="320" y="560" text-anchor="middle" font-size="15" fill="#1f5fa8">Upper 1–4: ESC board A, outputs MAIN 1–4</text>
+<text x="320" y="584" text-anchor="middle" font-size="15" fill="#c2560c">Lower 5–8: ESC board B, outputs MAIN 5–8</text>
+<text x="320" y="612" text-anchor="middle" font-size="13" fill="#333">CW clockwise, CCW counterclockwise, seen from above</text></svg>
