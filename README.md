@@ -1,5 +1,17 @@
 # DIY eVTOL
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/octet-logo-dark.svg">
+    <img src="images/octet-logo-light.svg" alt="Octet logo" height="90">
+  </picture>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/octode-logo-dark.svg">
+    <img src="images/octode-logo-light.svg" alt="Octode logo" height="90">
+  </picture>
+</p>
+
 An open-source project to design and build a single-seat crewed eVTOL (electric vertical takeoff and landing aircraft) for private, non-commercial recreational flying.
 
 The aircraft is named **Octet** (8 motors in 4 coaxial pairs). **Octode** is the small X500-based prototype used to work out the flight controller setup.
