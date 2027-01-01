@@ -1,4 +1,4 @@
-# DIY eVTOL
+# Octet eVTOL
 
 <p align="center">
   <picture>
